@@ -22,4 +22,4 @@ Software Engineering student at **UTEC** and Technical Support Specialist with s
 
 ### 📫 Connect with Me
 - **LinkedIn:** [linkedin.com/in/david-aguilar-3680a7249](https://www.linkedin.com/in/david-aguilar-3680a7249/)
-- **Email:** daguilarascencio@icloud.com
+- **Email:** davidalexisaguilar2019@gmail.com
